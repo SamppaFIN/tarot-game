@@ -1,0 +1,675 @@
+/* 🌟 COSMIC TAROT - CONSCIOUSNESS-AWARE STYLES */
+/* Built with Aurora UI Library and sacred principles */
+
+:root {
+    /* Cosmic Color Palette */
+    --cosmic-primary: #667eea;
+    --cosmic-secondary: #764ba2;
+    --cosmic-accent: #f093fb;
+    --cosmic-glow: #ffd700;
+    --cosmic-dark: #0a0a0f;
+    --cosmic-darker: #050508;
+    --cosmic-light: #f8f9ff;
+    --cosmic-text: rgba(255, 255, 255, 0.9);
+    --cosmic-text-muted: rgba(255, 255, 255, 0.6);
+    
+    /* Aurora Gradients */
+    --aurora-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    --cosmic-gradient: linear-gradient(135deg, #0c0c0c 0%, #1a1a2e 50%, #16213e 100%);
+    --nebula-gradient: linear-gradient(135deg, #f093fb 0%, #f5576c 50%, #4facfe 100%);
+    --galaxy-gradient: linear-gradient(135deg, #2c3e50 0%, #34495e 50%, #2c3e50 100%);
+    
+    /* Spacing */
+    --space-xs: 0.5rem;
+    --space-sm: 1rem;
+    --space-md: 1.5rem;
+    --space-lg: 2rem;
+    --space-xl: 3rem;
+    
+    /* Typography */
+    --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-size-xs: 0.75rem;
+    --font-size-sm: 0.875rem;
+    --font-size-base: 1rem;
+    --font-size-lg: 1.125rem;
+    --font-size-xl: 1.25rem;
+    --font-size-2xl: 1.5rem;
+    --font-size-3xl: 2rem;
+    --font-size-4xl: 2.5rem;
+    
+    /* Shadows */
+    --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.1);
+    --shadow-md: 0 4px 8px rgba(0, 0, 0, 0.15);
+    --shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.2);
+    --shadow-xl: 0 16px 32px rgba(0, 0, 0, 0.25);
+    --shadow-cosmic: 0 0 20px rgba(102, 126, 234, 0.3);
+    --shadow-glow: 0 0 30px rgba(255, 215, 0, 0.4);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-family);
+    background: var(--cosmic-gradient);
+    color: var(--cosmic-text);
+    overflow-x: hidden;
+    min-height: 100vh;
+    line-height: 1.6;
+}
+
+#app {
+    min-height: 100vh;
+    position: relative;
+}
+
+/* Screen Management */
+.screen {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    transform: translateX(100%);
+    overflow-y: auto;
+    padding: var(--space-md);
+}
+
+.screen.active {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(0);
+}
+
+.screen.prev {
+    transform: translateX(-100%);
+}
+
+/* Cosmic Background */
+.cosmic-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    background: var(--cosmic-gradient);
+}
+
+.stars {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-image: 
+        radial-gradient(2px 2px at 20px 30px, #fff, transparent),
+        radial-gradient(2px 2px at 40px 70px, rgba(255,255,255,0.8), transparent),
+        radial-gradient(1px 1px at 90px 40px, #fff, transparent),
+        radial-gradient(1px 1px at 130px 80px, rgba(255,255,255,0.6), transparent),
+        radial-gradient(2px 2px at 160px 30px, #fff, transparent);
+    background-repeat: repeat;
+    background-size: 200px 100px;
+    animation: twinkle 4s ease-in-out infinite alternate;
+}
+
+.aurora-effect {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: var(--nebula-gradient);
+    opacity: 0.1;
+    animation: aurora-flow 8s ease-in-out infinite;
+}
+
+@keyframes twinkle {
+    0% { opacity: 0.3; }
+    100% { opacity: 1; }
+}
+
+@keyframes aurora-flow {
+    0%, 100% { transform: translateX(-10%) scale(1.1); }
+    50% { transform: translateX(10%) scale(0.9); }
+}
+
+/* Welcome Screen */
+.welcome-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    text-align: center;
+    padding: var(--space-lg);
+    position: relative;
+    z-index: 1;
+}
+
+.moon-calendar-container {
+    margin-bottom: var(--space-lg);
+    transform: scale(0.8);
+}
+
+.cosmic-title {
+    margin-bottom: var(--space-lg);
+}
+
+.title-main {
+    display: block;
+    font-size: var(--font-size-4xl);
+    font-weight: 700;
+    background: var(--aurora-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: var(--space-sm);
+    text-shadow: 0 0 20px rgba(102, 126, 234, 0.5);
+}
+
+.title-sub {
+    display: block;
+    font-size: var(--font-size-lg);
+    color: var(--cosmic-text-muted);
+    font-weight: 400;
+}
+
+.welcome-description {
+    max-width: 600px;
+    font-size: var(--font-size-lg);
+    color: var(--cosmic-text-muted);
+    margin-bottom: var(--space-xl);
+    line-height: 1.7;
+}
+
+.aura-ring-container {
+    margin-bottom: var(--space-xl);
+    transform: scale(1.2);
+}
+
+.cosmic-button {
+    position: relative;
+    padding: var(--space-md) var(--space-xl);
+    background: var(--aurora-gradient);
+    border: none;
+    border-radius: 50px;
+    color: white;
+    font-size: var(--font-size-lg);
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: var(--shadow-lg);
+    overflow: hidden;
+    min-width: 200px;
+}
+
+.cosmic-button:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-xl), var(--shadow-cosmic);
+}
+
+.cosmic-button:active {
+    transform: translateY(0);
+}
+
+.cosmic-button.primary {
+    background: var(--nebula-gradient);
+    box-shadow: var(--shadow-lg), var(--shadow-glow);
+}
+
+.button-glow {
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    transition: left 0.6s;
+}
+
+.cosmic-button:hover .button-glow {
+    left: 100%;
+}
+
+.consciousness-principles {
+    margin-top: var(--space-xl);
+    font-size: var(--font-size-sm);
+    color: var(--cosmic-text-muted);
+    opacity: 0.8;
+}
+
+/* Quiz Screen */
+.quiz-header {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+    margin-bottom: var(--space-xl);
+}
+
+.progress-container {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+}
+
+.progress-bar {
+    flex: 1;
+    height: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: var(--aurora-gradient);
+    border-radius: 4px;
+    transition: width 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    width: 20%;
+}
+
+.progress-text {
+    font-size: var(--font-size-sm);
+    color: var(--cosmic-text-muted);
+    white-space: nowrap;
+}
+
+.mood-selector-container {
+    display: flex;
+    justify-content: center;
+}
+
+.quiz-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 60vh;
+}
+
+.question-container {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    padding: var(--space-xl);
+    margin-bottom: var(--space-xl);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: var(--shadow-lg);
+}
+
+.question-title {
+    font-size: var(--font-size-2xl);
+    font-weight: 600;
+    margin-bottom: var(--space-lg);
+    text-align: center;
+    color: var(--cosmic-text);
+}
+
+.question-options {
+    display: grid;
+    gap: var(--space-md);
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.question-option {
+    padding: var(--space-md);
+    background: rgba(255, 255, 255, 0.05);
+    border: 2px solid transparent;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    text-align: center;
+    font-size: var(--font-size-base);
+    color: var(--cosmic-text);
+}
+
+.question-option:hover {
+    background: rgba(255, 255, 255, 0.1);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.question-option.selected {
+    background: var(--aurora-gradient);
+    border-color: var(--cosmic-glow);
+    box-shadow: var(--shadow-cosmic);
+    transform: translateY(-2px);
+}
+
+.question-option .emoji {
+    font-size: var(--font-size-2xl);
+    display: block;
+    margin-bottom: var(--space-sm);
+}
+
+.quiz-navigation {
+    display: flex;
+    justify-content: space-between;
+    gap: var(--space-md);
+}
+
+.nav-button {
+    padding: var(--space-md) var(--space-lg);
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    color: var(--cosmic-text);
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    font-size: var(--font-size-base);
+    font-weight: 500;
+}
+
+.nav-button:hover:not(:disabled) {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-1px);
+}
+
+.nav-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Card Screen */
+.card-header {
+    text-align: center;
+    margin-bottom: var(--space-xl);
+}
+
+.card-header h2 {
+    font-size: var(--font-size-3xl);
+    font-weight: 700;
+    margin-bottom: var(--space-md);
+    background: var(--aurora-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.card-header p {
+    font-size: var(--font-size-lg);
+    color: var(--cosmic-text-muted);
+}
+
+.card-deck-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: var(--space-xl);
+    min-height: 300px;
+    align-items: center;
+}
+
+.card-deck {
+    display: flex;
+    gap: var(--space-md);
+    flex-wrap: wrap;
+    justify-content: center;
+    max-width: 800px;
+}
+
+.tarot-card {
+    width: 120px;
+    height: 180px;
+    background: var(--aurora-gradient);
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+    box-shadow: var(--shadow-lg);
+    border: 2px solid transparent;
+}
+
+.tarot-card:hover {
+    transform: translateY(-8px) scale(1.05);
+    box-shadow: var(--shadow-xl), var(--shadow-cosmic);
+}
+
+.tarot-card.selected {
+    border-color: var(--cosmic-glow);
+    transform: translateY(-12px) scale(1.1);
+    box-shadow: var(--shadow-xl), var(--shadow-glow);
+}
+
+.tarot-card .card-back {
+    width: 100%;
+    height: 100%;
+    background: var(--cosmic-gradient);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: var(--font-size-2xl);
+    color: var(--cosmic-glow);
+}
+
+.tarot-card .card-front {
+    width: 100%;
+    height: 100%;
+    background: white;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: var(--space-sm);
+    text-align: center;
+    transform: rotateY(180deg);
+    opacity: 0;
+    transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.tarot-card.flipped .card-front {
+    transform: rotateY(0deg);
+    opacity: 1;
+}
+
+.tarot-card.flipped .card-back {
+    transform: rotateY(180deg);
+    opacity: 0;
+}
+
+.card-name {
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    margin-bottom: var(--space-xs);
+}
+
+.card-symbol {
+    font-size: var(--font-size-2xl);
+    margin-bottom: var(--space-xs);
+}
+
+.card-meaning {
+    font-size: var(--font-size-xs);
+    color: #666;
+    line-height: 1.4;
+}
+
+.card-controls {
+    display: flex;
+    justify-content: center;
+    gap: var(--space-md);
+    flex-wrap: wrap;
+}
+
+/* Reading Screen */
+.reading-header {
+    text-align: center;
+    margin-bottom: var(--space-xl);
+}
+
+.reading-header h2 {
+    font-size: var(--font-size-3xl);
+    font-weight: 700;
+    margin-bottom: var(--space-md);
+    background: var(--aurora-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.reading-summary {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    padding: var(--space-lg);
+    margin-bottom: var(--space-xl);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.reading-content {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    padding: var(--space-xl);
+    margin-bottom: var(--space-xl);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: var(--shadow-lg);
+    line-height: 1.8;
+    font-size: var(--font-size-lg);
+}
+
+.reading-actions {
+    display: flex;
+    justify-content: center;
+    gap: var(--space-md);
+    flex-wrap: wrap;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .screen {
+        padding: var(--space-sm);
+    }
+    
+    .title-main {
+        font-size: var(--font-size-3xl);
+    }
+    
+    .welcome-description {
+        font-size: var(--font-size-base);
+    }
+    
+    .cosmic-button {
+        min-width: 160px;
+        padding: var(--space-sm) var(--space-lg);
+    }
+    
+    .question-options {
+        grid-template-columns: 1fr;
+    }
+    
+    .tarot-card {
+        width: 100px;
+        height: 150px;
+    }
+    
+    .card-deck {
+        gap: var(--space-sm);
+    }
+    
+    .quiz-navigation {
+        flex-direction: column;
+    }
+    
+    .reading-actions {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .reading-actions .cosmic-button {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+
+@media (max-width: 480px) {
+    .moon-calendar-container {
+        transform: scale(0.6);
+    }
+    
+    .aura-ring-container {
+        transform: scale(1);
+    }
+    
+    .tarot-card {
+        width: 80px;
+        height: 120px;
+    }
+    
+    .card-symbol {
+        font-size: var(--font-size-lg);
+    }
+    
+    .card-name {
+        font-size: var(--font-size-xs);
+    }
+    
+    .card-meaning {
+        font-size: 10px;
+    }
+}
+
+/* Animation Classes */
+.fade-in {
+    animation: fadeIn 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.slide-up {
+    animation: slideUp 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.pulse {
+    animation: pulse 2s infinite;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideUp {
+    from { 
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to { 
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+}
+
+/* Loading States */
+.loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 20px;
+    height: 20px;
+    margin: -10px 0 0 -10px;
+    border: 2px solid transparent;
+    border-top: 2px solid var(--cosmic-glow);
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}

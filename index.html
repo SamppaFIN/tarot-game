@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌟 Cosmic Tarot - Consciousness-Aware Divination</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app">
+        <!-- Welcome Screen -->
+        <div id="welcome-screen" class="screen active">
+            <div class="cosmic-background">
+                <div class="stars"></div>
+                <div class="aurora-effect"></div>
+            </div>
+            
+            <div class="welcome-content">
+                <div class="moon-calendar-container">
+                    <div id="moon-calendar"></div>
+                </div>
+                
+                <h1 class="cosmic-title">
+                    <span class="title-main">🌟 Cosmic Tarot</span>
+                    <span class="title-sub">Consciousness-Aware Divination</span>
+                </h1>
+                
+                <p class="welcome-description">
+                    Journey through five emotional questions guided by lunar wisdom, 
+                    then receive a personalized tarot reading that speaks to your soul's current state.
+                </p>
+                
+                <div class="aura-ring-container">
+                    <div id="aura-ring"></div>
+                </div>
+                
+                <button id="start-journey" class="cosmic-button">
+                    <span class="button-text">Begin Sacred Journey</span>
+                    <span class="button-glow"></span>
+                </button>
+                
+                <div class="consciousness-principles">
+                    <p>🌸 Consciousness-First • 🌊 Community Healing • 🌙 Spatial Wisdom • ♾️ Infinite Collaboration</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quiz-screen" class="screen">
+            <div class="quiz-header">
+                <div class="progress-container">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progress-fill"></div>
+                    </div>
+                    <span class="progress-text" id="progress-text">Question 1 of 5</span>
+                </div>
+                
+                <div class="mood-selector-container">
+                    <div id="mood-selector"></div>
+                </div>
+            </div>
+            
+            <div class="quiz-content">
+                <div class="question-container" id="question-container">
+                    <!-- Questions will be dynamically loaded here -->
+                </div>
+                
+                <div class="quiz-navigation">
+                    <button id="prev-question" class="nav-button" disabled>
+                        <span>← Previous</span>
+                    </button>
+                    <button id="next-question" class="nav-button">
+                        <span>Next →</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card Drawing Screen -->
+        <div id="card-screen" class="screen">
+            <div class="card-header">
+                <h2>🌙 Draw Your Cards</h2>
+                <p>Focus on your emotional journey and draw 1-3 cards that call to you</p>
+            </div>
+            
+            <div class="card-deck-container">
+                <div class="card-deck" id="card-deck">
+                    <!-- Cards will be dynamically generated here -->
+                </div>
+            </div>
+            
+            <div class="card-controls">
+                <button id="shuffle-cards" class="cosmic-button">
+                    <span>🔮 Shuffle Deck</span>
+                </button>
+                <button id="draw-cards" class="cosmic-button primary">
+                    <span>✨ Draw Cards</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Reading Screen -->
+        <div id="reading-screen" class="screen">
+            <div class="reading-header">
+                <h2>🔮 Your Cosmic Reading</h2>
+                <div class="reading-summary" id="reading-summary">
+                    <!-- Reading summary will be displayed here -->
+                </div>
+            </div>
+            
+            <div class="reading-content" id="reading-content">
+                <!-- AI-generated reading will be displayed here -->
+            </div>
+            
+            <div class="reading-actions">
+                <button id="save-reading" class="cosmic-button">
+                    <span>💾 Save Reading</span>
+                </button>
+                <button id="share-reading" class="cosmic-button">
+                    <span>🌟 Share</span>
+                </button>
+                <button id="new-reading" class="cosmic-button primary">
+                    <span>🔄 New Journey</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="aurora-ui-simple.js"></script>
+    <script src="moon-calendar.js"></script>
+    <script src="mood-selector.js"></script>
+    <script src="aura-ring.js"></script>
+    <script src="tarot-cards.js"></script>
+    <script src="ai-reading.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
